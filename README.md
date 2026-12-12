@@ -22,7 +22,7 @@ Fold 10 is used once, for the final report. Its labels never tune anything.
 ## Use the trained model (no training needed)
 
 1. Follow **Setup** below (install, download PTB-XL, run `src/data.py`).
-2. Download `ecgdetect-ai-models-v1.0.zip` from the [Releases page](https://github.com/allaeyoubi/ecgdetect-ai/releases)
+2. Download `ecgdetect-ai-models-v1.0.zip` from the [Releases page](https://github.com/guave-team/ecgdetect-ai/releases)
    and unzip it into the project so that you have a `models/` folder (7.4 MB: 3 CNNs in float16 + 5 RR models).
 3. Run:
 
